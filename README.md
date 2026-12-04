@@ -1,4 +1,4 @@
-# Multithreaded OS Scheduler in C
+# SchedCore - A Multithreaded OS Scheduler in C
 
 A scheduling simulator and a userspace multithreaded task scheduler, built from scratch in C with POSIX threads. It covers classic scheduling algorithms, thread synchronization, deadlock detection, starvation prevention and work stealing, with measurements at every stage.
 
